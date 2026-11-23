@@ -22,8 +22,10 @@ public class SortCompare {
         if (alg.equals("Insertion")) Insertion.sort(a);
         else if (alg.equals("Selection")) Selection.sort(a);
         else if (alg.equals("Shell")) Shell.sort(a);
+        else if (alg.equals("Quick")) Quick.sort(a);
+        else if (alg.equals("Quick3way")) Quick3way.sort(a);
         else if (alg.equals("System")) Arrays.sort(a);
-        // add Merge / Quick / Heap here when you implement them
+        // add Merge / Heap here when you want them in the comparison
         else throw new IllegalArgumentException("Invalid algorithm: " + alg);
         return timer.elapsedTime();
     }
