@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 765" width="480" height="765" role="img" aria-labelledby="title desc">
+  <title id="title">2-3 tree: insert D and split the root</title>
+  <desc id="desc">Four successive states of the book's root-split example. D enters the leaf A C; C rises to E J; E becomes the new root. Leaves A, D, H, L end at the same depth.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #14283b }
+    .title { font-size: 21px; font-weight: 700 }
+    .caption { font-size: 15px; font-weight: 600 }
+    .note { font-size: 12px; fill: #465969 }
+    .key { font: 600 18px monospace; text-anchor: middle; dominant-baseline: central }
+    .edge { stroke: #536978; stroke-width: 2; fill: none }
+    .box { fill: #fff; stroke: #546b79; stroke-width: 1.6 }
+    .active { fill: #daf3ee; stroke: #117564; stroke-width: 2.4 }
+    .rule { stroke: #ced7dc }
+  </style>
+  <defs>
+    <rect id="one" class="box" x="-18" y="-16" width="36" height="32" rx="5"/>
+    <rect id="two" class="box" x="-35" y="-16" width="70" height="32" rx="5"/>
+    <rect id="three" class="active" x="-51" y="-16" width="102" height="32" rx="5"/>
+    <rect id="focus" class="active" x="-18" y="-16" width="36" height="32" rx="5"/>
+  </defs>
+  <rect width="480" height="765" fill="#fafcfb"/>
+  <text class="title" x="20" y="33">2-3 tree / inserting D</text>
+  <text class="note" x="20" y="54">One box = one node. Green outline = node changed in this step.</text>
+  <g transform="translate(0 82)">
+    <text class="caption" x="20" y="8">1. Search: D is smaller than E. Follow the left link.</text>
+    <path class="edge" d="M216 64 L80 111 M240 64 V111 M264 64 L400 111"/>
+    <g transform="translate(240 48)"><use href="#two"/><text class="key">E | J</text></g>
+    <g transform="translate(80 127)"><use href="#two"/><text class="key">A | C</text></g>
+    <g transform="translate(240 127)"><use href="#one"/><text class="key">H</text></g>
+    <g transform="translate(400 127)"><use href="#one"/><text class="key">L</text></g>
+  </g>
+  <path class="rule" d="M20 242 H460"/>
+  <g transform="translate(0 257)">
+    <text class="caption" x="20" y="8">2. Insert: the leaf temporarily holds three keys.</text>
+    <path class="edge" d="M216 64 L80 111 M240 64 V111 M264 64 L400 111"/>
+    <g transform="translate(240 48)"><use href="#two"/><text class="key">E | J</text></g>
+    <g transform="translate(80 127)"><use href="#three"/><text class="key">A | C | D</text></g>
+    <g transform="translate(240 127)"><use href="#one"/><text class="key">H</text></g>
+    <g transform="translate(400 127)"><use href="#one"/><text class="key">L</text></g>
+  </g>
+  <path class="rule" d="M20 417 H460"/>
+  <g transform="translate(0 432)">
+    <text class="caption" x="20" y="8">3. Split the leaf: C rises. Now the root overflows.</text>
+    <path class="edge" d="M200 64 L60 111 M227 64 L160 111 M253 64 L320 111 M280 64 L420 111"/>
+    <g transform="translate(240 48)"><use href="#three"/><text class="key">C | E | J</text></g>
+    <g transform="translate(60 127)"><use href="#one"/><text class="key">A</text></g>
+    <g transform="translate(160 127)"><use href="#one"/><text class="key">D</text></g>
+    <g transform="translate(320 127)"><use href="#one"/><text class="key">H</text></g>
+    <g transform="translate(420 127)"><use href="#one"/><text class="key">L</text></g>
+  </g>
+  <path class="rule" d="M20 592 H460"/>
+  <g transform="translate(0 607)">
+    <text class="caption" x="20" y="8">4. Split the root: E rises. All leaves stay level.</text>
+    <path class="edge" d="M231 56 L110 74 M249 56 L370 74 M100 106 L60 121 M120 106 L160 121 M360 106 L320 121 M380 106 L420 121"/>
+    <g transform="translate(240 40)"><use href="#focus"/><text class="key">E</text></g>
+    <g transform="translate(110 90)"><use href="#one"/><text class="key">C</text></g>
+    <g transform="translate(370 90)"><use href="#one"/><text class="key">J</text></g>
+    <g transform="translate(60 137)"><use href="#one"/><text class="key">A</text></g>
+    <g transform="translate(160 137)"><use href="#one"/><text class="key">D</text></g>
+    <g transform="translate(320 137)"><use href="#one"/><text class="key">H</text></g>
+    <g transform="translate(420 137)"><use href="#one"/><text class="key">L</text></g>
+  </g>
+</svg>

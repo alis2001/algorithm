@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="650" viewBox="0 0 460 650" role="img" aria-labelledby="title desc">
+  <title id="title">Insert G into a bottom 2-node</title>
+  <desc id="desc">The root M has children E and T. G arrives as the red right child of E. A left rotation gives G a red left child E, and M is reconnected to G.</desc>
+  <style>
+    text {font-family:system-ui,sans-serif;fill:#172f42}
+    .edge {fill:none;stroke:#293845;stroke-width:2}
+    .red {fill:none;stroke:#b12d31;stroke-width:5}
+    .key {font-size:17px;font-weight:600;text-anchor:middle;dominant-baseline:central}
+    .heading {font-size:16px;font-weight:650}
+  </style>
+  <defs>
+    <rect id="node" x="-17" y="-14" width="34" height="28" rx="5" fill="white" stroke="#516676"/>
+    <g id="m"><use href="#node"/><text class="key">M</text></g>
+    <g id="e"><use href="#node"/><text class="key">E</text></g>
+    <g id="g"><use href="#node"/><text class="key">G</text></g>
+    <g id="t"><use href="#node"/><text class="key">T</text></g>
+  </defs>
+  <rect width="460" height="650" fill="#f7fafb"/>
+  <text x="16" y="31" font-size="21" font-weight="650">Insert G below the root</text>
+  <text x="16" y="55" font-size="13">Thin black: between boxes. Thick red: inside one box.</text>
+  <g transform="translate(0 76)">
+    <text class="heading" x="16" y="18">1. Search left at M, then right at E.</text>
+    <path class="edge" d="M225 58 L130 117 M225 58 L320 117"/>
+    <use href="#m" x="225" y="58"/><use href="#e" x="130" y="117"/><use href="#t" x="320" y="117"/>
+  </g>
+  <g transform="translate(0 234)">
+    <text class="heading" x="16" y="18">2. Attach G. The new red link leans right.</text>
+    <path class="edge" d="M225 58 L130 117 M225 58 L320 117"/>
+    <path class="red" d="M130 117 L198 173"/>
+    <use href="#m" x="225" y="58"/><use href="#e" x="130" y="117"/><use href="#t" x="320" y="117"/><use href="#g" x="198" y="173"/>
+  </g>
+  <g transform="translate(0 441)">
+    <text class="heading" x="16" y="18">3. Rotate at E. Reconnect M to G.</text>
+    <path class="edge" d="M225 58 L130 117 M225 58 L320 117"/>
+    <path class="red" d="M130 117 L62 173"/>
+    <use href="#m" x="225" y="58"/><use href="#g" x="130" y="117"/><use href="#t" x="320" y="117"/><use href="#e" x="62" y="173"/>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="795" viewBox="0 0 500 795" role="img" aria-labelledby="title desc">
+  <title id="title">Top-down insertion of E in a 2-3-4 tree</title>
+  <desc id="desc">The leaf B D F splits before insertion. D joins M in the root. E then joins F. The right leaf T never changes. Null links are omitted.</desc>
+  <rect x="0" y="0" width="500" height="795" fill="#f3f7fa" />
+  <text x="18" y="32" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="start">Insert E on the way down</text>
+  <text x="18" y="61" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Each box is one node. Empty links are omitted.</text>
+  <g transform="translate(0 82)">
+    <rect x="12" y="0" width="476" height="223" fill="white" rx="9" stroke="#c5d3dc" />
+    <text x="28" y="30" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="start">1. Find the full leaf</text>
+    <text x="28" y="56" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="normal" text-anchor="start">E &lt; M, so the search goes left. B, D, F fill that box.</text>
+    <line x1="236.0" y1="114" x2="142" y2="157" stroke="#567282" stroke-width="2" />
+    <line x1="264.0" y1="114" x2="358" y2="157" stroke="#567282" stroke-width="2" />
+    <rect x="233.0" y="80" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="250.0" y="103" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">M</text>
+    <rect x="91.0" y="157" width="102" height="34" fill="#d7f0eb" rx="5" stroke="#426074" />
+    <text x="108.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">B</text>
+    <line x1="125.0" y1="161" x2="125.0" y2="187" stroke="#a4b8c5" stroke-width="2" />
+    <text x="142.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">D</text>
+    <line x1="159.0" y1="161" x2="159.0" y2="187" stroke="#a4b8c5" stroke-width="2" />
+    <text x="176.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">F</text>
+    <rect x="341.0" y="157" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="358.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">T</text>
+  </g>
+  <g transform="translate(0 318)">
+    <rect x="12" y="0" width="476" height="223" fill="white" rx="9" stroke="#c5d3dc" />
+    <text x="28" y="30" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="start">2. Split before inserting E</text>
+    <text x="28" y="56" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="normal" text-anchor="start">D joins M. B and F become separate leaves.</text>
+    <line x1="222.0" y1="114" x2="92" y2="157" stroke="#567282" stroke-width="2" />
+    <line x1="250.0" y1="114" x2="250" y2="157" stroke="#567282" stroke-width="2" />
+    <line x1="278.0" y1="114" x2="408" y2="157" stroke="#567282" stroke-width="2" />
+    <rect x="216.0" y="80" width="68" height="34" fill="#d7f0eb" rx="5" stroke="#426074" />
+    <text x="233.0" y="103" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">D</text>
+    <line x1="250.0" y1="84" x2="250.0" y2="110" stroke="#a4b8c5" stroke-width="2" />
+    <text x="267.0" y="103" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">M</text>
+    <rect x="75.0" y="157" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="92.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">B</text>
+    <rect x="233.0" y="157" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="250.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">F</text>
+    <rect x="391.0" y="157" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="408.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">T</text>
+  </g>
+  <g transform="translate(0 554)">
+    <rect x="12" y="0" width="476" height="223" fill="white" rx="9" stroke="#c5d3dc" />
+    <text x="28" y="30" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="start">3. Continue into the middle leaf</text>
+    <text x="28" y="56" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="normal" text-anchor="start">D &lt; E &lt; M, so E belongs in the leaf with F.</text>
+    <line x1="222.0" y1="114" x2="92" y2="157" stroke="#567282" stroke-width="2" />
+    <line x1="250.0" y1="114" x2="250" y2="157" stroke="#567282" stroke-width="2" />
+    <line x1="278.0" y1="114" x2="408" y2="157" stroke="#567282" stroke-width="2" />
+    <rect x="216.0" y="80" width="68" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="233.0" y="103" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">D</text>
+    <line x1="250.0" y1="84" x2="250.0" y2="110" stroke="#a4b8c5" stroke-width="2" />
+    <text x="267.0" y="103" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">M</text>
+    <rect x="75.0" y="157" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="92.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">B</text>
+    <rect x="216.0" y="157" width="68" height="34" fill="#d7f0eb" rx="5" stroke="#426074" />
+    <text x="233.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">E</text>
+    <line x1="250.0" y1="161" x2="250.0" y2="187" stroke="#a4b8c5" stroke-width="2" />
+    <text x="267.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">F</text>
+    <rect x="391.0" y="157" width="34" height="34" fill="#ffffff" rx="5" stroke="#426074" />
+    <text x="408.0" y="180" fill="#153044" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">T</text>
+  </g>
+</svg>

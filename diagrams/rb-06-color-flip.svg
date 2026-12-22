@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="664" viewBox="0 0 460 664" role="img" aria-labelledby="title desc">
+  <title id="title">Inserting H: splitting E G H with a color flip</title>
+  <desc id="desc">M has children G and T. G already has a red left child E. H is inserted as G's red right child. In the last frame the links to E and H turn black, and the link from M to G turns red. No node moves in the flip.</desc>
+  <style>
+    text {font-family:system-ui,sans-serif;fill:#172f42}
+    .edge {fill:none;stroke:#293845;stroke-width:2}
+    .red {fill:none;stroke:#b12d31;stroke-width:5}
+    .key {font-size:17px;font-weight:600;text-anchor:middle;dominant-baseline:central}
+    .heading {font-size:16px;font-weight:650}
+  </style>
+  <defs>
+    <rect id="node" x="-17" y="-14" width="34" height="28" rx="5" fill="white" stroke="#516676"/>
+    <g id="base"><use href="#node" x="225" y="52"/><text class="key" x="225" y="52">M</text>
+      <use href="#node" x="130" y="108"/><text class="key" x="130" y="108">G</text>
+      <use href="#node" x="320" y="108"/><text class="key" x="320" y="108">T</text>
+      <use href="#node" x="62" y="164"/><text class="key" x="62" y="164">E</text></g>
+    <g id="h"><use href="#node" x="198" y="164"/><text class="key" x="198" y="164">H</text></g>
+  </defs>
+  <rect width="460" height="664" fill="#f7fafb"/>
+  <text x="16" y="31" font-size="21" font-weight="650">Insert H into the full box [E | G]</text>
+  <text x="16" y="55" font-size="13">Thick red: same logical box. Thin black: separate boxes.</text>
+  <g transform="translate(0 74)">
+    <text class="heading" x="16" y="18">1. Start where the previous insertion finished.</text>
+    <path class="edge" d="M225 52 L130 108 M225 52 L320 108"/>
+    <path class="red" d="M130 108 L62 164"/><use href="#base"/>
+  </g>
+  <g transform="translate(0 270)">
+    <text class="heading" x="16" y="18">2. H joins G on the right. Both children are red.</text>
+    <path class="edge" d="M225 52 L130 108 M225 52 L320 108"/>
+    <path class="red" d="M62 164 L130 108 L198 164"/><use href="#base"/><use href="#h"/>
+  </g>
+  <g transform="translate(0 466)">
+    <text class="heading" x="16" y="18">3. Flip at G. Same positions, different boxes.</text>
+    <path class="edge" d="M225 52 L320 108 M62 164 L130 108 L198 164"/>
+    <path class="red" d="M225 52 L130 108"/><use href="#base"/><use href="#h"/>
+  </g>
+</svg>

@@ -1,3 +1,5 @@
+import java.util.Comparator;
+
 import edu.princeton.cs.algs4.In;
 import edu.princeton.cs.algs4.StdOut;
 
@@ -14,10 +16,22 @@ public class Insertion {
         }
     }
 
+    // Insertion sorting with a Comparator (book §2.5)
+    public static void sort(Object[] a, Comparator c)
+    {
+        int N = a.length;
+        for (int i = 1; i < N; i++)
+            for (int j = i; j > 0 && less(c, a[j], a[j-1]); j--)
+                exch(a, j, j-1);
+    }
+
     private static boolean less(Comparable v, Comparable w)
     {
         return v.compareTo(w) < 0;
     }
+
+    private static boolean less(Comparator c, Object v, Object w)
+    { return c.compare(v, w) < 0; }
 
     private static void exch(Comparable[] a, int i, int j)
     {
@@ -25,6 +39,9 @@ public class Insertion {
         a[i] = a[j];
         a[j] = t;
     }
+
+    private static void exch(Object[] a, int i, int j)
+    { Object t = a[i]; a[i] = a[j]; a[j] = t; }
 
     private static void show(Comparable[] a)
     {

@@ -2,17 +2,26 @@
  *  Compilation:  javac-algs4 MaxPQ.java
  *  Execution:    java-algs4 MaxPQ
  *
- *  Algorithm 2.6 — heap-based priority queue (Algorithms 4e).
+ *  Algorithm 2.6 — heap-based priority queue (Algorithms 4e),
+ *  plus Comparator support from §2.5.
  *
  ******************************************************************************/
+
+import java.util.Comparator;
 
 import edu.princeton.cs.algs4.StdOut;
 
 public class MaxPQ<Key extends Comparable<Key>> {
     private Key[] pq;   // heap-ordered complete binary tree
     private int N = 0;  // in pq[1..N] with pq[0] unused
+    private Comparator<Key> comparator;  // null → use natural order
 
     public MaxPQ(int maxN) {
+        pq = (Key[]) new Comparable[maxN + 1];
+    }
+
+    public MaxPQ(int maxN, Comparator<Key> comparator) {
+        this.comparator = comparator;
         pq = (Key[]) new Comparable[maxN + 1];
     }
 
@@ -33,7 +42,10 @@ public class MaxPQ<Key extends Comparable<Key>> {
     }
 
     private boolean less(int i, int j) {
-        return pq[i].compareTo(pq[j]) < 0;
+        if (comparator == null)
+            return pq[i].compareTo(pq[j]) < 0;
+        else
+            return comparator.compare(pq[i], pq[j]) < 0;
     }
 
     private void exch(int i, int j) {
